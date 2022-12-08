@@ -1,8 +1,8 @@
 You can enable this feature on the custom breadcrumbs configuration screen
 under the HTML element identifiers section. There are several options that
 provide html class identifiers for theming custom breadcrumb links, including
-add a 'custom-breadcrumbs-home' ID attribute to the home breadcrumb item,
-adding numbered class attributes 'custom-breadcrumbs-item-N' for each
+add a `custom-breadcrumbs-home` ID attribute to the home breadcrumb item,
+adding numbered class attributes `custom-breadcrumbs-item-N` for each
 breadcrumb item, adding even and odd classes to breadcrumb items and storing an
 identifier that is unique for each defined custom breadcrumbs. Using this
 last option requires modifying your sites phptemplate_breadcrumb (or theme
