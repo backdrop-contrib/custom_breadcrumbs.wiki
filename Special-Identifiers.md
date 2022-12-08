@@ -2,23 +2,25 @@ Special identifiers are provided as a separate,
 optional module - `custom_breadcrumbs_identifiers`. At present, this module
 provides the following identifiers:
 
-`<none>`              - Produces a plain text crumb. This identifier should not
+```
+<none>              - Produces a plain text crumb. This identifier should not
                       be used with the pipe (|) symbol.
-`<pathauto>`          - Cleans the given path using your pathauto replacement
+<pathauto>          - Cleans the given path using your pathauto replacement
                       rules.
-`<book-hierarchy>`    - Provides crumbs for each parent node of a book page.
+<book-hierarchy>    - Provides crumbs for each parent node of a book page.
                       Whatever is placed in the corresponding position of the
                       title area will be ignored. It should not be used with
                       the pipe (|) symbol.
-`<page-title>`        - Provides a plain text crumb using the page title. Whatever
+<page-title>        - Provides a plain text crumb using the page title. Whatever
                       is placed in the corresponding position of the title area
                       will be ignored. It should not be used with the pipe (|)
                       symbol.
-`<menu-parent-trail>` - Produces crumbs for each parent item for the given path.
+<menu-parent-trail> - Produces crumbs for each parent item for the given path.
                       The title information for this line will be ignored
                       because the menu link titles are used. If a path is not
                       provided following the pipe (|) symbol, the current path
                       with be used.
+```
 
 Additional special identifiers can be developed and added by contributed
 modules that implement hook_cb_identifier_list(), to provide a description of
