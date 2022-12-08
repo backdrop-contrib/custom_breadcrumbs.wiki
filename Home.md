@@ -1,3 +1,5 @@
+## Summary
+
 * Enable the module and any option submodules (see below for details)
 * Assign 'administer custom breadcrumbs' permission to those roles that should
    be allowed to add/edit/delete custom breadcrumbs.
